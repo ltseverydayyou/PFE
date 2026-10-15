@@ -1,0 +1,29 @@
+stages:
+  - sync
+
+sync-script-bundle:
+  stage: sync
+  image: mcr.microsoft.com/powershell:7.5-ubuntu-22.04
+  resource_group: script-bundle
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_PIPELINE_SOURCE == "push"'
+      changes:
+        - scripts/**/*
+        - tools/Generate-ScriptBundle.ps1
+        - .gitlab-ci.yml
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_PIPELINE_SOURCE == "web"'
+  before_script:
+    - apt-get update -qq && apt-get install -y -qq git
+  script:
+    - pwsh -NoProfile -File tools/Generate-ScriptBundle.ps1
+    - |
+      if git diff --quiet -- ScriptsReturn.json; then
+        echo "ScriptsReturn.json is current"
+        exit 0
+      fi
+      git config user.name "GitLab CI"
+      git config user.email "gitlab-ci@users.noreply.gitlab.com"
+      git add -- ScriptsReturn.json
+      git commit -m "chore: regenerate ScriptsReturn.json [skip ci]"
+      git remote set-url origin "https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git"
+      git push origin "HEAD:${CI_DEFAULT_BRANCH}"
