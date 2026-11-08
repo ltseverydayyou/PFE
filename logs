@@ -1,8 +1,8 @@
 
 log = [[
-<*font* color="#9AA4B2">\<b>OCTOBER 14, 2026\</b>\</*font*>
+<font color="#9AA4B2"><b>OCTOBER 14, 2026</b></font>
 
-<*font* color="#9AA4B2">\<b>MAIN\</b>\</*font*>
+<font color="#9AA4B2"><b>MAIN</b></font>
 
 • Added a new 1v1 PvP gamemode (BETA)
   Compete against another player across three maps
@@ -21,7 +21,7 @@ log = [[
   Adjusted duplicate item compensation
 
 
-<*font* color="#9AA4B2">\<b>PVP (BETA)\</b>\</*font*>
+<font color="#9AA4B2"><b>PVP (BETA)</b></font>
 
 • Cross-server 1v1 matchmaking
 • PvP lasts for 3 rounds
@@ -33,9 +33,9 @@ log = [[
 • Leaving early cancels match rewards
 
 
-<*font* color="#9AA4B2">\<b>OCTOBER 6, 2026\</b>\</*font*>
+<font color="#9AA4B2"><b>OCTOBER 6, 2026</b></font>
 
-<*font* color="#9AA4B2">\<b>MAIN\</b>\</*font*>
+<font color="#9AA4B2"><b>MAIN</b></font>
 
 • Reworked the Game Menu and related windows
   Improved layouts and controls for PC, mobile, and console
@@ -57,7 +57,7 @@ log = [[
   Supports 2/2, 3/1, 1/3, all-left, and all-right layouts
 
 
-<*font* color="#9AA4B2">\<b>PERFORMANCE\</b>\</*font*>
+<font color="#9AA4B2"><b>PERFORMANCE</b></font>
 
 • Improved overall game performance and stability
 
@@ -68,7 +68,7 @@ log = [[
 • Improved handling of interrupted map loads and repeated transitions
 
 
-<*font* color="#9AA4B2">\<b>FIXES\</b>\</*font*>
+<font color="#9AA4B2"><b>FIXES</b></font>
 
 • Fixed ability issues, including problems after respawning
 
