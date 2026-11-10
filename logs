@@ -1,90 +1,19 @@
 
 log = [[
-<font color="#9AA4B2"><b>OCTOBER 14, 2026</b></font>
+<font color="#B6C0CE"><b>November 10, 2026</b></font>
 
-<font color="#9AA4B2"><b>MAIN</b></font>
+<font color="#A4E5C5" size="12"><b>Gameplay</b></font>
+- Events and Anomalies have been lowered down to <b>5% chance</b> in public servers.
+- Events and Anomalies are OFF by default in private servers. The owner can turn them on from the private server panel.
+- Rescue Escapees by default use your friend's avatar now.
+- <font color="#FFD48A"><b>PvP is temporarily down for maintenance.</b></font>
 
-• Added a new 1v1 PvP gamemode (BETA)
-  Compete against another player across three maps
-  Each player gets their own copy of the same map
-  Buttons and map progress determine the winner
-  Earn XP, fragments, tickets, and PvP wins
+<font color="#CCBDFF" size="12"><b>Shop</b></font>
+- Recoded the shop system to reduce animations, effects, etc.
+- Rewrote the 3D preview system for Tanks and Animations and instead of being a default dummy rig it is now <b>your avatar</b>. With options to zoom, rotate, and auto-rotate (CURRENTLY IN BETA).
 
-• Added a PvP section to the menu
-  Join matchmaking and check your queue status
-  View match details, rules, and rewards
-  Includes a BETA label while the mode is still being developed
-
-• Reduced the Season Pass from 100 to 50 tiers
-  Rebalanced XP requirements and progression
-  Reduced excessive fragments, tickets, and XP rewards
-  Adjusted duplicate item compensation
-
-
-<font color="#9AA4B2"><b>PVP (BETA)</b></font>
-
-• Cross-server 1v1 matchmaking
-• PvP lasts for 3 rounds
-• Picks 3 random maps with random difficulties
-• Player with the better overall score wins
-• Winners receive larger rewards
-• Losing players still receive rewards for participating
-• Players who make no progress earn less
-• Leaving early cancels match rewards
-
-
-<font color="#9AA4B2"><b>OCTOBER 6, 2026</b></font>
-
-<font color="#9AA4B2"><b>MAIN</b></font>
-
-• Reworked the Game Menu and related windows
-  Improved layouts and controls for PC, mobile, and console
-
-• Reworked the BottomHUD
-
-• Updated map cards in the map list and voting window
-
-• Added draggable scrollbars to scrolling windows
-  Supports both touch and mouse controls
-
-• Added a Leaders section to the GameMenu
-  View global rankings for Wins and Best Winstreak
-
-• Improved leaderboard updates after player stats are changed
-
-• Expanded mobile button arrangement options
-  Choose each button's side and order
-  Supports 2/2, 3/1, 1/3, all-left, and all-right layouts
-
-
-<font color="#9AA4B2"><b>PERFORMANCE</b></font>
-
-• Improved overall game performance and stability
-
-• Improved map loading and transitions between the lobby and maps
-
-• Reduced lag spikes when entering maps, dying, and returning to the lobby
-
-• Improved handling of interrupted map loads and repeated transitions
-
-
-<font color="#9AA4B2"><b>FIXES</b></font>
-
-• Fixed ability issues, including problems after respawning
-
-• Fixed lobby visibility issues during map transitions and deaths
-
-• Improved HUD fitting on smaller mobile screens
-  Added clearance for the jump button and other touch controls
-
-• Fixed Mobile UI Scale hiding behavior
-  Menu buttons now shrink and hide correctly instead of becoming transparent
-
-• Fixed excessive spacing and misaligned air/timer values
-
-• Fixed inconsistent heights and alignment between HUD panels and buttons
-
-• Fixed scrollbar sizing and touch interaction issues
+<font color="#9ED4FF" size="12"><b>Menu</b></font>
+- Rewrote the Game Menu UI to have fewer animations, rendering, and a size fix to the UI being small on bigger viewports (should be scaled properly now).
 ]]
 
 return log
