@@ -1,19 +1,26 @@
 
 log = [[
+<font color="#B6C0CE"><b>November 11, 2026</b></font>
+
+<font color="#7700ff" size="12"><b>Core</b></font>
+- Redesigned Season Pass Window (looked sloppy and trash so had to be changed duh)
+- Reordered the Tab list in the Game Menu UI
+- Compacted: Settings, Game Modes, Badges windows in Game Menu
+
 <font color="#B6C0CE"><b>November 10, 2026</b></font>
 
 <font color="#A4E5C5" size="12"><b>Gameplay</b></font>
-- Events and Anomalies have been lowered down to <b>5% chance</b> in public servers.
-- Events and Anomalies are OFF by default in private servers. The owner can turn them on from the private server panel.
-- Rescue Escapees by default use your friend's avatar now.
-- <font color="#FFD48A"><b>PvP is temporarily down for maintenance.</b></font>
+- Events and Anomalies have been lowered down to <b>5% chance</b> in public servers
+- Events and Anomalies are OFF by default in private servers. The owner can turn them on from the private server panel
+- Rescue Escapees by default use your friend's avatar now
+- <font color="#FFD48A"><b>PvP is temporarily down for maintenance</b></font>
 
 <font color="#CCBDFF" size="12"><b>Shop</b></font>
-- Recoded the shop system to reduce animations, effects, etc.
-- Rewrote the 3D preview system for Tanks and Animations and instead of being a default dummy rig it is now <b>your avatar</b>. With options to zoom, rotate, and auto-rotate (CURRENTLY IN BETA).
+- Recoded the shop system to reduce animations, effects, etc
+- Rewrote the 3D preview system for Tanks and Animations and instead of being a default dummy rig it is now <b>your avatar</b>. With options to zoom, rotate, and auto-rotate (CURRENTLY IN BETA)
 
 <font color="#9ED4FF" size="12"><b>Menu</b></font>
-- Rewrote the Game Menu UI to have fewer animations, rendering, and a size fix to the UI being small on bigger viewports (should be scaled properly now).
+- Rewrote the Game Menu UI to have fewer animations, rendering, and a size fix to the UI being small on bigger viewports (should be scaled properly now)
 ]]
 
 return log
