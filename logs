@@ -1,5 +1,25 @@
 
 log = [[
+<font color="#B6C0CE"><b>November 16, 2026</b></font>
+
+<font color="#7700ff" size="12"><b>Core</b></font>
+- Cleaned up the topbar with less buttons covering up the screen
+- Fixed Daily Challenges overlapping other menus
+
+<font color="#CCBDFF" size="12"><b>Shop</b></font>
+- Fixed an issue with the Shop UI not changing its color by Accent Color option
+- Added All, Owned and Unowned tank filters
+- Tanks can now be bought with Tickets or Fragments (25% more)
+- Fixed Season Pass tanks not showing up in the Shop
+
+<font color="#CCBDFF" size="12"><b>Fragments</b></font>
+- Added custom chat name colors (500 Fragments)
+- Added a daily rotation system that contains Animations or Emotes (500 Fragments each)
+- Added a color picker for individual button marker states (5 Tickets or 20 Fragments)
+
+<font color="#FFD48A" size="12"><b>Season Pass</b></font>
+- Added the ability to claim forgotten rewards from previous seasons
+
 <font color="#B6C0CE"><b>November 11, 2026</b></font>
 
 <font color="#7700ff" size="12"><b>Core</b></font>
