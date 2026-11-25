@@ -1,5 +1,14 @@
 
 log = [[
+<font color="#B6C0CE"><b>November 25, 2026</b></font>
+
+<font color="#7700ff" size="12"><b>Core</b></font>
+- Reworked the round intermission scaling across devices
+- Fixed the map thumbnail covering the map preview during intermission
+- Improved zipline tilting near walls and fixed sideways dismounts
+- Fixed Timeline UI staying on screen after dying or leaving spectate
+- Fixed a button delay that has been around for months (with my stupidity i made buttons wait for gamepass checks and XP rewards before registering) Buttons now register right away while rewards are handled separately
+
 <font color="#B6C0CE"><b>November 16, 2026</b></font>
 
 <font color="#7700ff" size="12"><b>Core</b></font>
