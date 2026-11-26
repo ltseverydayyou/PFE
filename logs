@@ -2,6 +2,9 @@
 log = [[
 <font color="#B6C0CE"><b>November 26, 2026</b></font>
 
+<font color="#636664" size="12"><b>Game Modes</b></font>
+- Added Map Testing [BETA]
+
 <font color="#A4E5C5" size="12"><b>Physics Rework</b></font>
 - Reworked jumping, sliding, swimming, walljumping and ziplining
 - Improved movement when making sharp turns
