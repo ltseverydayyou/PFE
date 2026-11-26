@@ -1,5 +1,23 @@
 
 log = [[
+<font color="#B6C0CE"><b>November 26, 2026</b></font>
+
+<font color="#A4E5C5" size="12"><b>Physics Rework</b></font>
+- Reworked jumping, sliding, swimming, walljumping and ziplining
+- Improved movement when making sharp turns
+- Changed how your character collides with objects
+- Removed Slide Physics and WallJump Physics options (Slide Free Roam is still available)
+
+<font color="#FFD48A" size="12"><b>Game Modes</b></font>
+- Added a new gamemode called <b>Old Physics</b> for those who prefer PFE's previous movement
+- Old Physics has its own wins, shop, leaderboards, Season Pass, Daily Challenges and other progression
+
+<font color="#7700ff" size="12"><b>Core</b></font>
+- Fixed being able to move roughly a second before the map actually started
+
+<font color="#9ED4FF" size="12"><b>Menu</b></font>
+- Fixed Queue Next Round not closing the Game Menu and putting you in the lift when you're dead
+
 <font color="#B6C0CE"><b>November 25, 2026</b></font>
 
 <font color="#7700ff" size="12"><b>Core</b></font>
