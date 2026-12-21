@@ -1,0 +1,92 @@
+
+log = [[
+<font color="#B6C0CE"><b>December 13, 2026</b></font>
+
+<font color="#A4E5C5" size="12"><b>Physics</b></font>
+- Brought back the old movement physics
+- Removed Old Physics from the Game Modes menu
+
+<font color="#7700ff" size="12"><b>Core</b></font>
+- Fixed AirTank pickups and Timeline touch triggers
+- Fixed FOV issues after dying
+- Fixed false exploit kicks caused by client errors
+
+<font color="#FFD48A" size="12"><b>Run Verification [BETA]</b></font>
+- Added verified runs and verification codes
+- Using cheats during a map makes that run unverified
+- Private server owners can switch between Practice and Verified Mode
+
+<font color="#B6C0CE"><b>November 26, 2026</b></font>
+
+<font color="#636664" size="12"><b>Game Modes</b></font>
+- Added Map Testing [BETA]
+
+<font color="#A4E5C5" size="12"><b>Physics Rework</b></font>
+- Reworked jumping, sliding, swimming, walljumping and ziplining
+- Improved movement when making sharp turns
+- Changed how your character collides with objects
+- Removed Slide Physics and WallJump Physics options (Slide Free Roam is still available)
+
+<font color="#FFD48A" size="12"><b>Game Modes</b></font>
+- Added a new gamemode called <b>Old Physics</b> for those who prefer PFE's previous movement
+- Old Physics has its own wins, shop, leaderboards, Season Pass, Daily Challenges and other progression
+
+<font color="#7700ff" size="12"><b>Core</b></font>
+- Fixed being able to move roughly a second before the map actually started
+
+<font color="#9ED4FF" size="12"><b>Menu</b></font>
+- Fixed Queue Next Round not closing the Game Menu and putting you in the lift when you're dead
+
+<font color="#B6C0CE"><b>November 25, 2026</b></font>
+
+<font color="#7700ff" size="12"><b>Core</b></font>
+- Reworked the round intermission scaling across devices
+- Fixed the map thumbnail covering the map preview during intermission
+- Improved zipline tilting near walls and fixed sideways dismounts
+- Fixed Timeline UI staying on screen after dying or leaving spectate
+- Fixed a button delay that has been around for months (with my stupidity i made buttons wait for gamepass checks and XP rewards before registering) Buttons now register right away while rewards are handled separately
+
+<font color="#B6C0CE"><b>November 16, 2026</b></font>
+
+<font color="#7700ff" size="12"><b>Core</b></font>
+- Cleaned up the topbar with less buttons covering up the screen
+- Fixed Daily Challenges overlapping other menus
+
+<font color="#CCBDFF" size="12"><b>Shop</b></font>
+- Fixed an issue with the Shop UI not changing its color by Accent Color option
+- Added All, Owned and Unowned tank filters
+- Tanks can now be bought with Tickets or Fragments (25% more)
+- Fixed Season Pass tanks not showing up in the Shop
+
+<font color="#CCBDFF" size="12"><b>Fragments</b></font>
+- Added custom chat name colors (500 Fragments)
+- Added a daily rotation system that contains Animations or Emotes (500 Fragments each)
+- Added a color picker for individual button marker states (5 Tickets or 20 Fragments)
+
+<font color="#FFD48A" size="12"><b>Season Pass</b></font>
+- Added the ability to claim forgotten rewards from previous seasons
+
+<font color="#B6C0CE"><b>November 11, 2026</b></font>
+
+<font color="#7700ff" size="12"><b>Core</b></font>
+- Redesigned Season Pass Window (looked sloppy and trash so had to be changed duh)
+- Reordered the Tab list in the Game Menu UI
+- Compacted: Settings, Game Modes, Badges windows in Game Menu
+
+<font color="#B6C0CE"><b>November 10, 2026</b></font>
+
+<font color="#A4E5C5" size="12"><b>Gameplay</b></font>
+- Events and Anomalies have been lowered down to <b>5% chance</b> in public servers
+- Events and Anomalies are OFF by default in private servers. The owner can turn them on from the private server panel
+- Rescue Escapees by default use your friend's avatar now
+- <font color="#FFD48A"><b>PvP is temporarily down for maintenance</b></font>
+
+<font color="#CCBDFF" size="12"><b>Shop</b></font>
+- Recoded the shop system to reduce animations, effects, etc
+- Rewrote the 3D preview system for Tanks and Animations and instead of being a default dummy rig it is now <b>your avatar</b>. With options to zoom, rotate, and auto-rotate (CURRENTLY IN BETA)
+
+<font color="#9ED4FF" size="12"><b>Menu</b></font>
+- Rewrote the Game Menu UI to have fewer animations, rendering, and a size fix to the UI being small on bigger viewports (should be scaled properly now)
+]]
+
+return log
