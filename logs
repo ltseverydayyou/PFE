@@ -1,5 +1,12 @@
 
 log = [[
+<font color="#B6C0CE"><b>December 26, 2026</b></font>
+
+<font color="#7700ff" size="12"><b>Core</b></font>
+- Fixed map events stopping as soon as everyone finished.
+- Fixed the button vignette showing up for everyone instead of the players who pressed the button
+- Fixed character animations restarting in the lobby when the round state changes
+
 <font color="#B6C0CE"><b>December 13, 2026</b></font>
 
 <font color="#A4E5C5" size="12"><b>Physics</b></font>
